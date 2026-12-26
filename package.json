@@ -1,8 +1,8 @@
 {
   "name": "godot4-ai-toolkit-lite",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Godot 4.x AI Toolkit Lite (Free edition) — GDScript static pre-compiler and AI agent skill",
-  "main": "SKILL.md",
+  "main": "index.js",
   "files": [
     "SKILL.md",
     "knowledge",
@@ -13,5 +13,6 @@
     "bundle": {
       "patch": "./cordis.patch.yml"
     }
-  }
+  },
+  "type": "module"
 }

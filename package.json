@@ -6,7 +6,8 @@
   "files": [
     "SKILL.md",
     "knowledge",
-    "scripts"
+    "scripts",
+    "cordis.patch.yml"
   ],
   "dsh": {
     "bundle": {

@@ -1,0 +1,11 @@
+{
+  "name": "godot4-ai-toolkit-lite",
+  "version": "1.0.0",
+  "description": "Godot 4.x AI Toolkit Lite (Free edition) — GDScript static pre-compiler and AI agent skill",
+  "main": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "knowledge",
+    "scripts"
+  ]
+}

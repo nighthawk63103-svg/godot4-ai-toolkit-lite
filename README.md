@@ -34,5 +34,18 @@ python3 scripts/dsh_mcp_godot.py --audit path/to/godot_project
 
 ---
 
+## Подключение как MCP-сервер (GigaCode Desktop, Cursor, Claude Desktop)
+
+Пакет работает без установки сторонних Python-библиотек через встроенный `mcp_server.py` (stdio JSON-RPC 2.0):
+
+* **Команда запуска:** `python3`
+* **Аргументы:** `/полный/путь/к/godot4-ai-toolkit-lite/mcp_server.py`
+
+Доступные MCP-инструменты:
+* `godot_post_write_guard` — проверка синтаксиса и отступов `.gd` после записи.
+* `godot_static_audit` — полный статический аудит проекта Godot 4 (`.gd`, `.tscn`, `.tres`).
+
+---
+
 ## Лицензия
 MIT

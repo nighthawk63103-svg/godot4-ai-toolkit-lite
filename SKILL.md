@@ -1,6 +1,6 @@
 ---
 name: godot4-ai-toolkit-lite
-description: Godot 4.x AI Toolkit Lite (Free edition) - GDScript static pre-compiler and AI agent skill: static code/scene linter and auto-fixer (.gd/.tscn/.tres), runtime log error extractor, and Blender .glb 3D asset generator, zero external Python dependencies.
+description: Godot 4.x AI Toolkit Lite - GDScript static pre-compiler and AI agent skill: static code/scene linter and auto-fixer (.gd/.tscn/.tres), runtime log error extractor, and Blender .glb 3D asset generator, zero external Python dependencies.
 ---
 
 # Godot 4.8 AI Workflow Toolkit
